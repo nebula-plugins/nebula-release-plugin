@@ -8,7 +8,7 @@ enum TimestampPrecision {
     HOURS(createDateTimeFormatter("yyyyMMddHH")),
     MINUTES(createDateTimeFormatter("yyyyMMddHHmm")),
     SECONDS(createDateTimeFormatter("yyyyMMddHHmmss")),
-    MILLISECONDS(createDateTimeFormatter("YYYYMMddHHmmssSSS"))
+    MILLISECONDS(createDateTimeFormatter("yyyyMMddHHmmssSSS"))
 
     final DateTimeFormatter dateTimeFormatter
 
